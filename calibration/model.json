@@ -1,8 +1,8 @@
 {
   "cpuFraction": 0.7,
-  "w2Slowdown": 1.3,
+  "w2Slowdown": 1.14,
   "childMinMs": 150,
-  "childThreads": 1,
+  "childThreads": 2,
   "childMemMB": 100,
   "pollMs": 100,
   "pollBurnMs": 5,

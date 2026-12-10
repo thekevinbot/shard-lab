@@ -30,7 +30,27 @@ Each logs its ratios (`[timing]`, `[budget]`), so factors can be set from real n
 
 Refresh these by repeating the reads below (read-only `gh` against twilightfactory) and replacing the TSVs.
 
-CALIBRATION_TABLE
+Calibrated 2026-12-10.
+
+| what | twilightfactory (real) | source | shard-lab |
+|---|---|---|---|
+| spec files, tests | 545 files, 2354 tests | vitest summary in the log of train run 48492502429 | same paths and counts (`files.tsv`), plus 3 timing specs |
+| per-file duration | median of 3 runs per file; 2347 s summed | per-file lines in the logs of runs 48492502429, 48479761361, 48478872987 | `files.tsv` |
+| suite, vitest Duration (1 job, 2 workers) | 1326-1665 s (1370, 1665, 1326, 1350) | the same runs plus 48490229304 | 1266 s in warm-up 48550292616 under the first model; see below |
+| budget step | 175-191 s, 10 files, 13 tests | same runs | 196 s (`budget.tsv`) |
+| setup (checkout to suite start) | 36-49 s, warm caches | step times of the same runs | 98 s cold in the warm-up; warm runs record it per job |
+| Train tests job | median about 26.7 min (24.4-32.2) | 8 successful train runs, 2026-12-10 04:21-07:31 UTC | 26.1 min in the warm-up (cold setup) |
+| contention, 2 to 3 to 4 workers | median tf spec x1.35 and x1.71 of 2 workers; slowest 4-shard job 114, 102, 107 s | #274's maxWorkers A/B, run 46781733977 | per-file x1.16 and x1.46; shard 1 of 8 suite 201, 157, 148 s (probe runs 48555167227, 48555172032, 48555175827) |
+| timing spec misses | a timing spec missed its budget at 3 workers | #274, tests.yml comment | timing spec passed at 2 workers (max ratio 1.17), failed at 3 (1.81) and 4 |
+| runner | ubuntu-latest, 4 vCPU, public repo | | same |
+
+How the model got here:
+
+1. First model: 1 thread per child, `w2Slowdown` 1.3. The warm-up ran files at 0.87x of their real time, and the timing specs ran at 1.03x of idle: 2 workers of 1 thread each did not contend on 4 vCPUs, so worker count could not matter.
+2. Probes with 2 threads per child and `w2Slowdown` 1.0 (shard 1 of 8, branch `probe-t2`): files ran at 1.10x at 2 workers, with contention growing at 3 and 4 workers, and the timing spec failing at 3 and 4 as in tf.
+3. Shipped: 2 threads per child, `w2Slowdown` 1.14, so files land at about 1.0x at 2 workers.
+
+Known gap: contention grows less with workers here than in tf (x1.16 and x1.46 against x1.35 and x1.71), so 3 and 4 workers look better here than they would there. More threads per child would close it; not tuned further.
 
 ## Running a benchmark
 
