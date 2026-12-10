@@ -1,0 +1,54 @@
+name: bench
+# bench/driver.py reads the strategy back from the run name.
+run-name: "${{ inputs.label }} n=${{ inputs.shards }} w=${{ inputs.workers }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: Shard count N (vitest --shard=i/N)
+        default: "1"
+      shard_list:
+        description: JSON list of the shards to run, normally [1..N]
+        default: "[1]"
+      workers:
+        description: vitest workers per job
+        default: "2"
+      label:
+        description: Benchmark name; groups runs for the driver
+        default: adhoc
+      warm:
+        description: Save the image and pnpm store caches
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(inputs.shard_list) }}
+    env:
+      SHARD_LAB_IMAGE: shard-lab-tests
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: ./.github/actions/setup
+        with:
+          save: ${{ inputs.warm }}
+      - name: suite
+        run: scripts/run.sh --maxWorkers=${{ inputs.workers }} --shard=${{ matrix.shard }}/${{ inputs.shards }} --reporter=default --reporter=github-actions
+      # The budgets after the suite on the same runner, as in tf. Sharded too, so each shard carries its share.
+      - name: budget
+        if: ${{ !cancelled() }}
+        env:
+          SUITE: budget
+        run: scripts/run.sh --shard=${{ matrix.shard }}/${{ inputs.shards }} --passWithNoTests --reporter=default --reporter=github-actions

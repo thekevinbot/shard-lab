@@ -1,0 +1,94 @@
+{
+ "label": "bench1",
+ "rounds": 5,
+ "strategies": [
+  {
+   "shards": 1,
+   "workers": 2
+  },
+  {
+   "shards": 2,
+   "workers": 2
+  },
+  {
+   "shards": 3,
+   "workers": 2
+  },
+  {
+   "shards": 4,
+   "workers": 2
+  },
+  {
+   "shards": 5,
+   "workers": 2
+  },
+  {
+   "shards": 6,
+   "workers": 2
+  },
+  {
+   "shards": 7,
+   "workers": 2
+  },
+  {
+   "shards": 8,
+   "workers": 2
+  },
+  {
+   "shards": 9,
+   "workers": 2
+  },
+  {
+   "shards": 10,
+   "workers": 2
+  },
+  {
+   "shards": 11,
+   "workers": 2
+  },
+  {
+   "shards": 12,
+   "workers": 2
+  },
+  {
+   "shards": 13,
+   "workers": 2
+  },
+  {
+   "shards": 14,
+   "workers": 2
+  },
+  {
+   "shards": 15,
+   "workers": 2
+  },
+  {
+   "shards": 16,
+   "workers": 2
+  },
+  {
+   "shards": 17,
+   "workers": 2
+  },
+  {
+   "shards": 18,
+   "workers": 2
+  },
+  {
+   "shards": 19,
+   "workers": 2
+  },
+  {
+   "shards": 20,
+   "workers": 2
+  },
+  {
+   "shards": 1,
+   "workers": 3
+  },
+  {
+   "shards": 1,
+   "workers": 4
+  }
+ ]
+}

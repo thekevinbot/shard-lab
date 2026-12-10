@@ -1,0 +1,6 @@
+allowBuilds:
+  "@anthropic-ai/claude-code": false
+  lefthook: false
+minimumReleaseAgeExclude:
+  - "@anthropic-ai/claude-code"
+  - "@anthropic-ai/claude-code-*"

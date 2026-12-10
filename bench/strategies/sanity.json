@@ -1,0 +1,10 @@
+{
+ "label": "sanity",
+ "rounds": 1,
+ "strategies": [
+  {
+   "shards": 1,
+   "workers": 2
+  }
+ ]
+}

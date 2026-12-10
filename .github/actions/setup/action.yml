@@ -1,0 +1,54 @@
+name: Set up tests
+description: Loads the test image and installs the repo inside it, from caches, as tf's setup-tests does.
+
+inputs:
+  save:
+    description: Save the image and store caches (warm-up runs only; tf's train runs never save).
+    default: "false"
+
+runs:
+  using: composite
+  steps:
+    - id: image
+      uses: actions/cache/restore@v5
+      with:
+        path: ${{ runner.temp }}/test-image
+        key: test-image-${{ hashFiles('docker/Dockerfile') }}
+    - if: steps.image.outputs.cache-hit == 'true'
+      shell: bash
+      run: |
+        docker load -i "$RUNNER_TEMP/test-image/image.tar"
+        rm -f "$RUNNER_TEMP/test-image/image.tar"
+    - if: steps.image.outputs.cache-hit != 'true'
+      shell: bash
+      run: docker build -t shard-lab-tests docker
+    - if: steps.image.outputs.cache-hit != 'true' && inputs.save == 'true'
+      shell: bash
+      run: |
+        mkdir -p "$RUNNER_TEMP/test-image"
+        docker save -o "$RUNNER_TEMP/test-image/image.tar" shard-lab-tests
+    - if: steps.image.outputs.cache-hit != 'true' && inputs.save == 'true'
+      uses: actions/cache/save@v5
+      with:
+        path: ${{ runner.temp }}/test-image
+        key: test-image-${{ hashFiles('docker/Dockerfile') }}
+    - shell: bash
+      run: echo "PNPM_STORE_KEY=pnpm-store-${{ hashFiles('package.json', 'pnpm-workspace.yaml') }}" >> "$GITHUB_ENV"
+    - id: store
+      uses: actions/cache/restore@v5
+      with:
+        path: .cache/pnpm-store
+        key: ${{ env.PNPM_STORE_KEY }}
+        restore-keys: pnpm-store-
+    # No lockfile, as in tf, so each install resolves.
+    - shell: bash
+      env:
+        pnpm_config_frozen_lockfile: "false"
+      run: |
+        docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:$PWD" -w "$PWD" \
+          -e pnpm_config_frozen_lockfile -e pnpm_config_store_dir="$PWD/.cache/pnpm-store" shard-lab-tests pnpm install
+    - if: steps.store.outputs.cache-hit != 'true' && inputs.save == 'true'
+      uses: actions/cache/save@v5
+      with:
+        path: .cache/pnpm-store
+        key: ${{ env.PNPM_STORE_KEY }}

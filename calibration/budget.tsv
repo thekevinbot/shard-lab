@@ -1,0 +1,11 @@
+path	tests	ms
+tests/budget/files-tab.test.ts	1	5165
+tests/budget/first-paint.test.ts	2	1223
+tests/budget/idle-calls.test.ts	1	25139
+tests/budget/memory.test.ts	1	45563
+tests/budget/refresh.test.ts	2	18057
+tests/budget/review-list.test.ts	2	2460
+tests/budget/review-long-chat.test.ts	1	928
+tests/budget/startup.test.ts	1	7590
+tests/budget/state.test.ts	1	1216
+tests/budget/system-tab.test.ts	1	70863
