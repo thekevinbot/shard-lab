@@ -2,12 +2,13 @@
 # requires-python = ">=3.11"
 # dependencies = ["matplotlib"]
 # ///
-"""Plots results/<label>.csv (from driver.py) to results/<label>.png.
+"""Plots results/<label>-runs.csv (from driver.py) to results/<label>-runs.png.
 
-    uv run bench/plot.py results/<label>.csv
+    uv run bench/plot.py results/<label>-runs.csv
 
-Train runs per hour = floor(CONCURRENT_JOBS / jobs per run) * 60 / median wall minutes: how many runs of a
-strategy the account can finish in an hour with every runner busy.
+Critical path = the slowest job's execution time (started to completed): the run's time if every shard got a
+runner at once. Runner minutes = the sum of job execution times. Neither counts queue time, which competing CI moves.
+Train runs per hour = floor(CONCURRENT_JOBS / jobs per run) * 60 / median critical-path minutes.
 """
 
 import csv
@@ -36,7 +37,7 @@ def main(path):
     keys = sorted(by)
     workers = sorted({w for _, w in keys})
 
-    fig, axes = plt.subplots(3, 1, figsize=(10, 13), constrained_layout=True)
+    fig, axes = plt.subplots(4, 1, figsize=(10, 17), constrained_layout=True)
     for ax in axes:
         ax.spines[["top", "right"]].set_visible(False)
         ax.grid(axis="y", color="#e5e5e5", linewidth=0.8)
@@ -46,19 +47,33 @@ def main(path):
     ax = axes[0]
     for w in workers:
         ns = [n for n, ww in keys if ww == w]
-        walls = [[int(r["wall_s"]) / 60 for r in by[(n, w)]] for n in ns]
+        walls = [[int(r["critical_path_s"]) / 60 for r in by[(n, w)]] for n in ns]
         color = WORKER_COLORS.get(w, MUTED)
         ax.plot(ns, [statistics.median(x) for x in walls], "-o", color=color, lw=2, ms=6, label=f"{w} workers, median")
         ax.plot(ns, [statistics.mean(x) for x in walls], "--", color=color, lw=1.5, label=f"{w} workers, mean")
         for n, x in zip(ns, walls):
             ax.scatter([n] * len(x), x, s=10, color=color, alpha=0.35, linewidths=0)
-    ax.set_title("Wall time, run created to last job done", color=INK, loc="left")
+    ax.set_title("Critical path: slowest job, started to completed", color=INK, loc="left")
     ax.set_xlabel("shards (N)")
     ax.set_ylabel("minutes")
     ax.set_ylim(bottom=0)
     ax.legend(frameon=False)
 
     ax = axes[1]
+    for w in workers:
+        ns = [n for n, ww in keys if ww == w]
+        mins = [[float(r["runner_min"]) for r in by[(n, w)]] for n in ns]
+        color = WORKER_COLORS.get(w, MUTED)
+        ax.plot(ns, [statistics.median(x) for x in mins], "-o", color=color, lw=2, ms=6, label=f"{w} workers, median")
+        for n, x in zip(ns, mins):
+            ax.scatter([n] * len(x), x, s=10, color=color, alpha=0.35, linewidths=0)
+    ax.set_title("Runner minutes per run (sum of job execution times)", color=INK, loc="left")
+    ax.set_xlabel("shards (N)")
+    ax.set_ylabel("minutes")
+    ax.set_ylim(bottom=0)
+    ax.legend(frameon=False)
+
+    ax = axes[2]
     all_by = defaultdict(list)
     for r in rows:
         if r["valid"] == "1":
@@ -74,13 +89,13 @@ def main(path):
     ax.set_ylim(0, 110)
     ax.tick_params(axis="x", labelrotation=90, labelsize=8)
 
-    ax = axes[2]
+    ax = axes[3]
     for w in workers:
         ns = [n for n, ww in keys if ww == w]
         tph = []
         for n in ns:
             jobs = statistics.median(int(r["jobs"]) for r in by[(n, w)])
-            wall = statistics.median(int(r["wall_s"]) for r in by[(n, w)]) / 60
+            wall = statistics.median(int(r["critical_path_s"]) for r in by[(n, w)]) / 60
             tph.append((CONCURRENT_JOBS // jobs) * 60 / wall)
         ax.plot(ns, tph, "-o", color=WORKER_COLORS.get(w, MUTED), lw=2, ms=6, label=f"{w} workers")
     ax.set_title(f"Train runs per hour the account can sustain ({CONCURRENT_JOBS} concurrent jobs)", color=INK, loc="left")
@@ -92,14 +107,15 @@ def main(path):
     out = path.rsplit(".", 1)[0] + ".png"
     fig.savefig(out, dpi=130)
     print(out)
-    print("\nshards workers runs pass median_wall_min mean_wall_min median_queue_s runner_min")
+    print("\nshards workers runs pass median_critical_min mean_critical_min median_runner_min clean_runs median_clean_wall_min")
     for k in keys:
         rs = by[k]
         print(k[0], k[1], len(rs), sum(r["conclusion"] == "success" for r in rs),
-              round(statistics.median(int(r["wall_s"]) for r in rs) / 60, 1),
-              round(statistics.mean(int(r["wall_s"]) for r in rs) / 60, 1),
-              statistics.median(int(r["queue_s"]) for r in rs),
-              round(statistics.median(float(r["runner_min"]) for r in rs), 1))
+              round(statistics.median(int(r["critical_path_s"]) for r in rs) / 60, 1),
+              round(statistics.mean(int(r["critical_path_s"]) for r in rs) / 60, 1),
+              round(statistics.median(float(r["runner_min"]) for r in rs), 1),
+              sum(r["clean"] == "1" for r in rs),
+              round(statistics.median(int(r["wall_s"]) for r in rs if r["clean"] == "1") / 60, 1) if any(r["clean"] == "1" for r in rs) else "")
 
 
 if __name__ == "__main__":

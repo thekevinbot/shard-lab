@@ -45,10 +45,19 @@ jobs:
         with:
           save: ${{ inputs.warm }}
       - name: suite
-        run: scripts/run.sh --maxWorkers=${{ inputs.workers }} --shard=${{ matrix.shard }}/${{ inputs.shards }} --reporter=default --reporter=github-actions
+        run: scripts/run.sh --maxWorkers=${{ inputs.workers }} --shard=${{ matrix.shard }}/${{ inputs.shards }} --reporter=default --reporter=github-actions --reporter=json --outputFile.json=vitest/suite.json
       # The budgets after the suite on the same runner, as in tf. Sharded too, so each shard carries its share.
       - name: budget
         if: ${{ !cancelled() }}
         env:
           SUITE: budget
-        run: scripts/run.sh --shard=${{ matrix.shard }}/${{ inputs.shards }} --passWithNoTests --reporter=default --reporter=github-actions
+        run: scripts/run.sh --shard=${{ matrix.shard }}/${{ inputs.shards }} --passWithNoTests --reporter=default --reporter=github-actions --reporter=json --outputFile.json=vitest/budget.json
+      # The raw vitest results, kept by bench/driver.py.
+      - name: upload
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: vitest-shard-${{ matrix.shard }}
+          path: vitest/
+          if-no-files-found: ignore
+          retention-days: 7
