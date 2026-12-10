@@ -1,0 +1,548 @@
+[
+ {
+  "id": 149201823906,
+  "run_id": 48560668877,
+  "workflow_name": "Train tests",
+  "head_branch": "train",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48560668877",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAivR8oog",
+  "head_sha": "46d85322d4459ce69601e0be316d07ec005461c5",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149201823906",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48560668877/job/149201823906",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-10T13:50:00Z",
+  "started_at": "2026-12-10T13:50:02Z",
+  "completed_at": "2026-12-10T14:18:52Z",
+  "name": "Train tests",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-10T13:50:02Z",
+    "completed_at": "2026-12-10T13:50:03Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-10T13:50:03Z",
+    "completed_at": "2026-12-10T13:50:04Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-10T13:50:04Z",
+    "completed_at": "2026-12-10T13:50:07Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-10T13:50:07Z",
+    "completed_at": "2026-12-10T13:50:57Z"
+   },
+   {
+    "name": "Run node .github/scripts/tests-progress.mjs tests-progress/progress.json &",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-10T13:50:57Z",
+    "completed_at": "2026-12-10T14:15:14Z"
+   },
+   {
+    "name": "Run tests/docker/run.sh replay",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-10T14:15:14Z",
+    "completed_at": "2026-12-10T14:18:49Z"
+   },
+   {
+    "name": "Post Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 10,
+    "started_at": "2026-12-10T14:18:49Z",
+    "completed_at": "2026-12-10T14:18:49Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 11,
+    "started_at": "2026-12-10T14:18:49Z",
+    "completed_at": "2026-12-10T14:18:49Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 12,
+    "started_at": "2026-12-10T14:18:49Z",
+    "completed_at": "2026-12-10T14:18:49Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-10T14:18:49Z",
+    "completed_at": "2026-12-10T14:18:49Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149201823906",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000012102,
+  "runner_name": "GitHub Actions 1000012102",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149179630738,
+  "run_id": 48554410991,
+  "workflow_name": "Train tests",
+  "head_branch": "train-fix-2561",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48554410991",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu8yEkg",
+  "head_sha": "4652fb0fdae2ae967f68fb1c100963773a9a94de",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149179630738",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48554410991/job/149179630738",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-10T13:16:19Z",
+  "started_at": "2026-12-10T13:16:21Z",
+  "completed_at": "2026-12-10T13:48:54Z",
+  "name": "Train tests",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-10T13:16:22Z",
+    "completed_at": "2026-12-10T13:16:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-10T13:16:23Z",
+    "completed_at": "2026-12-10T13:16:24Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-10T13:16:24Z",
+    "completed_at": "2026-12-10T13:16:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-10T13:16:25Z",
+    "completed_at": "2026-12-10T13:17:21Z"
+   },
+   {
+    "name": "Run node .github/scripts/tests-progress.mjs tests-progress/progress.json &",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-10T13:17:21Z",
+    "completed_at": "2026-12-10T13:44:55Z"
+   },
+   {
+    "name": "Run tests/docker/run.sh replay",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-10T13:44:55Z",
+    "completed_at": "2026-12-10T13:48:51Z"
+   },
+   {
+    "name": "Post Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 10,
+    "started_at": "2026-12-10T13:48:51Z",
+    "completed_at": "2026-12-10T13:48:51Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 11,
+    "started_at": "2026-12-10T13:48:51Z",
+    "completed_at": "2026-12-10T13:48:51Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 12,
+    "started_at": "2026-12-10T13:48:51Z",
+    "completed_at": "2026-12-10T13:48:51Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-10T13:48:51Z",
+    "completed_at": "2026-12-10T13:48:52Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149179630738",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000012097,
+  "runner_name": "GitHub Actions 1000012097",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149177514033,
+  "run_id": 48553810026,
+  "workflow_name": "Train tests",
+  "head_branch": "train",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48553810026",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu6w4MQ",
+  "head_sha": "2bebd8ee2a0e9d573335f99a2f5b442028208fae",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149177514033",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48553810026/job/149177514033",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-10T13:13:03Z",
+  "started_at": "2026-12-10T13:13:05Z",
+  "completed_at": "2026-12-10T13:43:53Z",
+  "name": "Train tests",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-10T13:13:06Z",
+    "completed_at": "2026-12-10T13:13:06Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-10T13:13:06Z",
+    "completed_at": "2026-12-10T13:13:08Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-10T13:13:08Z",
+    "completed_at": "2026-12-10T13:13:08Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-10T13:13:08Z",
+    "completed_at": "2026-12-10T13:14:04Z"
+   },
+   {
+    "name": "Run node .github/scripts/tests-progress.mjs tests-progress/progress.json &",
+    "status": "completed",
+    "conclusion": "failure",
+    "number": 5,
+    "started_at": "2026-12-10T13:14:04Z",
+    "completed_at": "2026-12-10T13:40:39Z"
+   },
+   {
+    "name": "Run tests/docker/run.sh replay",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-10T13:40:39Z",
+    "completed_at": "2026-12-10T13:43:50Z"
+   },
+   {
+    "name": "Post Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 10,
+    "started_at": "2026-12-10T13:43:50Z",
+    "completed_at": "2026-12-10T13:43:50Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "skipped",
+    "number": 11,
+    "started_at": "2026-12-10T13:43:50Z",
+    "completed_at": "2026-12-10T13:43:50Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 12,
+    "started_at": "2026-12-10T13:43:50Z",
+    "completed_at": "2026-12-10T13:43:51Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-10T13:43:51Z",
+    "completed_at": "2026-12-10T13:43:51Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149177514033",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000012096,
+  "runner_name": "GitHub Actions 1000012096",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149176206057,
+  "run_id": 48553429814,
+  "workflow_name": "PR tests (tf-test/46ebb0e28350-1f29d0)",
+  "head_branch": "tf-test/46ebb0e28350-1f29d0",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48553429814",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu5hC6Q",
+  "head_sha": "46ebb0e2835008a2ff4f6365cd0f1f8ae09f075f",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149176206057",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48553429814/job/149176206057",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-10T13:11:03Z",
+  "started_at": "2026-12-10T13:11:05Z",
+  "completed_at": "2026-12-10T13:11:15Z",
+  "name": "select",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-10T13:11:06Z",
+    "completed_at": "2026-12-10T13:11:07Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-10T13:11:07Z",
+    "completed_at": "2026-12-10T13:11:09Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-10T13:11:09Z",
+    "completed_at": "2026-12-10T13:11:12Z"
+   },
+   {
+    "name": "Select specs",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-10T13:11:12Z",
+    "completed_at": "2026-12-10T13:11:12Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-10T13:11:12Z",
+    "completed_at": "2026-12-10T13:11:12Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 8,
+    "started_at": "2026-12-10T13:11:12Z",
+    "completed_at": "2026-12-10T13:11:13Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 9,
+    "started_at": "2026-12-10T13:11:13Z",
+    "completed_at": "2026-12-10T13:11:13Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149176206057",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000012094,
+  "runner_name": "GitHub Actions 1000012094",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149176338320,
+  "run_id": 48553429814,
+  "workflow_name": "PR tests (tf-test/46ebb0e28350-1f29d0)",
+  "head_branch": "tf-test/46ebb0e28350-1f29d0",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48553429814",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu5pHkA",
+  "head_sha": "46ebb0e2835008a2ff4f6365cd0f1f8ae09f075f",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149176338320",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48553429814/job/149176338320",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-10T13:11:15Z",
+  "started_at": "2026-12-10T13:11:17Z",
+  "completed_at": "2026-12-10T13:12:26Z",
+  "name": "named specs (specs)",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-10T13:11:18Z",
+    "completed_at": "2026-12-10T13:11:18Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-10T13:11:18Z",
+    "completed_at": "2026-12-10T13:11:19Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-10T13:11:19Z",
+    "completed_at": "2026-12-10T13:11:57Z"
+   },
+   {
+    "name": "Tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-10T13:11:57Z",
+    "completed_at": "2026-12-10T13:12:24Z"
+   },
+   {
+    "name": "Post Run ./.github/actions/setup-tests",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-10T13:12:24Z",
+    "completed_at": "2026-12-10T13:12:24Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 8,
+    "started_at": "2026-12-10T13:12:24Z",
+    "completed_at": "2026-12-10T13:12:25Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 9,
+    "started_at": "2026-12-10T13:12:25Z",
+    "completed_at": "2026-12-10T13:12:25Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149176338320",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000012095,
+  "runner_name": "GitHub Actions 1000012095",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149176342136,
+  "run_id": 48553429814,
+  "workflow_name": "PR tests (tf-test/46ebb0e28350-1f29d0)",
+  "head_branch": "tf-test/46ebb0e28350-1f29d0",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48553429814",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu5pWeA",
+  "head_sha": "46ebb0e2835008a2ff4f6365cd0f1f8ae09f075f",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149176342136",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48553429814/job/149176342136",
+  "status": "completed",
+  "conclusion": "skipped",
+  "created_at": "2026-12-10T13:11:16Z",
+  "started_at": "2026-12-10T13:11:16Z",
+  "completed_at": "2026-12-10T13:11:15Z",
+  "name": "tests (${{ matrix.name }})",
+  "steps": [],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149176342136",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": null,
+  "runner_name": null,
+  "runner_group_id": null,
+  "runner_group_name": null
+ },
+ {
+  "id": 149176342319,
+  "run_id": 48553429814,
+  "workflow_name": "PR tests (tf-test/46ebb0e28350-1f29d0)",
+  "head_branch": "tf-test/46ebb0e28350-1f29d0",
+  "run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/runs/48553429814",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOSUaNqc8AAAAiu5pXLw",
+  "head_sha": "46ebb0e2835008a2ff4f6365cd0f1f8ae09f075f",
+  "url": "https://api.github.com/repos/thekevinbot/twilightfactory/actions/jobs/149176342319",
+  "html_url": "https://github.com/thekevinbot/twilightfactory/actions/runs/48553429814/job/149176342319",
+  "status": "completed",
+  "conclusion": "skipped",
+  "created_at": "2026-12-10T13:11:16Z",
+  "started_at": "2026-12-10T13:11:16Z",
+  "completed_at": "2026-12-10T13:11:15Z",
+  "name": "repeat added or changed specs",
+  "steps": [],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/twilightfactory/check-runs/149176342319",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": null,
+  "runner_name": null,
+  "runner_group_id": null,
+  "runner_group_name": null
+ }
+]
