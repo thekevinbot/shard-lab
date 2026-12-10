@@ -1,2 +1,3 @@
 label,shards,workers,run_id,valid,reason,conclusion,jobs,critical_path_s,runner_min,slowest_suite_s,median_job_s,created_at,first_job_started,last_job_completed,queue_s,max_job_queue_s,wall_s,jobs_with_neighbour,clean,failed_tests
 bench1,1,2,48556226202,1,,success,1,1666,27.8,1438,1666,2026-12-10T13:26:08Z,2026-12-10T13:26:11Z,2026-12-10T13:53:57Z,3,2,1669,1,0,
+bench1,2,2,48561649220,1,,success,2,883,28.5,763,883,2026-12-10T13:55:09Z,2026-12-10T13:55:12Z,2026-12-10T14:09:56Z,3,3,887,2,0,
