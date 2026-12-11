@@ -1,0 +1,866 @@
+[
+ {
+  "id": 149653979127,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BJ_9w",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979127",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979127",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:10:48Z",
+  "name": "shard 5",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:22Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:59Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:59Z",
+    "completed_at": "2026-12-11T01:10:41Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:10:41Z",
+    "completed_at": "2026-12-11T01:10:44Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:10:44Z",
+    "completed_at": "2026-12-11T01:10:45Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:10:45Z",
+    "completed_at": "2026-12-11T01:10:45Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:10:45Z",
+    "completed_at": "2026-12-11T01:10:46Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:10:46Z",
+    "completed_at": "2026-12-11T01:10:46Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979127",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013150,
+  "runner_name": "GitHub Actions 1000013150",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979426,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKBIg",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979426",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979426",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:11:43Z",
+  "name": "shard 4",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:22Z",
+    "completed_at": "2026-12-11T01:07:26Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:26Z",
+    "completed_at": "2026-12-11T01:07:27Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:27Z",
+    "completed_at": "2026-12-11T01:07:52Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:52Z",
+    "completed_at": "2026-12-11T01:11:10Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:11:10Z",
+    "completed_at": "2026-12-11T01:11:39Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:11:39Z",
+    "completed_at": "2026-12-11T01:11:40Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:11:40Z",
+    "completed_at": "2026-12-11T01:11:40Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:11:40Z",
+    "completed_at": "2026-12-11T01:11:40Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:11:40Z",
+    "completed_at": "2026-12-11T01:11:40Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979426",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013151,
+  "runner_name": "GitHub Actions 1000013151",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979596,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKBzA",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979596",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979596",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:21Z",
+  "completed_at": "2026-12-11T01:12:13Z",
+  "name": "shard 1",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:32Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:32Z",
+    "completed_at": "2026-12-11T01:07:37Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:37Z",
+    "completed_at": "2026-12-11T01:08:09Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:08:09Z",
+    "completed_at": "2026-12-11T01:11:16Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:11:16Z",
+    "completed_at": "2026-12-11T01:12:08Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:12:08Z",
+    "completed_at": "2026-12-11T01:12:10Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:12:10Z",
+    "completed_at": "2026-12-11T01:12:10Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:12:10Z",
+    "completed_at": "2026-12-11T01:12:10Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:12:10Z",
+    "completed_at": "2026-12-11T01:12:10Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979596",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013152,
+  "runner_name": "GitHub Actions 1000013152",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979678,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKCHg",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979678",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979678",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:11:16Z",
+  "name": "shard 6",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:22Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:28Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:28Z",
+    "completed_at": "2026-12-11T01:07:57Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:57Z",
+    "completed_at": "2026-12-11T01:11:03Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:11:03Z",
+    "completed_at": "2026-12-11T01:11:12Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:11:12Z",
+    "completed_at": "2026-12-11T01:11:13Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:11:13Z",
+    "completed_at": "2026-12-11T01:11:13Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:11:13Z",
+    "completed_at": "2026-12-11T01:11:14Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:11:14Z",
+    "completed_at": "2026-12-11T01:11:14Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979678",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013153,
+  "runner_name": "GitHub Actions 1000013153",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979702,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKCNg",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979702",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979702",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:12:24Z",
+  "name": "shard 2",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:22Z",
+    "completed_at": "2026-12-11T01:07:24Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:24Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:08:12Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:08:12Z",
+    "completed_at": "2026-12-11T01:11:53Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:11:53Z",
+    "completed_at": "2026-12-11T01:12:21Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:12:21Z",
+    "completed_at": "2026-12-11T01:12:22Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:12:22Z",
+    "completed_at": "2026-12-11T01:12:22Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:12:22Z",
+    "completed_at": "2026-12-11T01:12:22Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:12:22Z",
+    "completed_at": "2026-12-11T01:12:22Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979702",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013154,
+  "runner_name": "GitHub Actions 1000013154",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979710,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKCPg",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979710",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979710",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:10:39Z",
+  "name": "shard 3",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:21Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:24Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:24Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:46Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:46Z",
+    "completed_at": "2026-12-11T01:10:34Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:10:34Z",
+    "completed_at": "2026-12-11T01:10:37Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:10:37Z",
+    "completed_at": "2026-12-11T01:10:38Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:10:38Z",
+    "completed_at": "2026-12-11T01:10:38Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:10:38Z",
+    "completed_at": "2026-12-11T01:10:38Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:10:38Z",
+    "completed_at": "2026-12-11T01:10:38Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979710",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013157,
+  "runner_name": "GitHub Actions 1000013157",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979800,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKCmA",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979800",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979800",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:11:30Z",
+  "name": "shard 7",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:21Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:24Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:24Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:54Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:54Z",
+    "completed_at": "2026-12-11T01:10:10Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:10:10Z",
+    "completed_at": "2026-12-11T01:11:27Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:11:27Z",
+    "completed_at": "2026-12-11T01:11:28Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:11:28Z",
+    "completed_at": "2026-12-11T01:11:28Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:11:28Z",
+    "completed_at": "2026-12-11T01:11:28Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:11:28Z",
+    "completed_at": "2026-12-11T01:11:28Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979800",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013155,
+  "runner_name": "GitHub Actions 1000013155",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ },
+ {
+  "id": 149653979819,
+  "run_id": 48687495910,
+  "workflow_name": "bench1 n=8 w=2",
+  "head_branch": "main",
+  "run_url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/runs/48687495910",
+  "run_attempt": 1,
+  "node_id": "CR_kwDOWON1c88AAAAi2BKCqw",
+  "head_sha": "f9fd6e03a305615f7c6f2c2481b2ac02376a2193",
+  "url": "https://api.github.com/repos/thekevinbot/shard-lab/actions/jobs/149653979819",
+  "html_url": "https://github.com/thekevinbot/shard-lab/actions/runs/48687495910/job/149653979819",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-11T01:07:18Z",
+  "started_at": "2026-12-11T01:07:20Z",
+  "completed_at": "2026-12-11T01:10:54Z",
+  "name": "shard 8",
+  "steps": [
+   {
+    "name": "Set up job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 1,
+    "started_at": "2026-12-11T01:07:21Z",
+    "completed_at": "2026-12-11T01:07:22Z"
+   },
+   {
+    "name": "Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 2,
+    "started_at": "2026-12-11T01:07:22Z",
+    "completed_at": "2026-12-11T01:07:24Z"
+   },
+   {
+    "name": "Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 3,
+    "started_at": "2026-12-11T01:07:24Z",
+    "completed_at": "2026-12-11T01:07:25Z"
+   },
+   {
+    "name": "Run ./.github/actions/setup",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 4,
+    "started_at": "2026-12-11T01:07:25Z",
+    "completed_at": "2026-12-11T01:07:49Z"
+   },
+   {
+    "name": "suite",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 5,
+    "started_at": "2026-12-11T01:07:49Z",
+    "completed_at": "2026-12-11T01:10:46Z"
+   },
+   {
+    "name": "budget",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 6,
+    "started_at": "2026-12-11T01:10:46Z",
+    "completed_at": "2026-12-11T01:10:50Z"
+   },
+   {
+    "name": "upload",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 7,
+    "started_at": "2026-12-11T01:10:50Z",
+    "completed_at": "2026-12-11T01:10:52Z"
+   },
+   {
+    "name": "Post Run actions/setup-node@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 13,
+    "started_at": "2026-12-11T01:10:52Z",
+    "completed_at": "2026-12-11T01:10:52Z"
+   },
+   {
+    "name": "Post Run actions/checkout@v5",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 14,
+    "started_at": "2026-12-11T01:10:52Z",
+    "completed_at": "2026-12-11T01:10:52Z"
+   },
+   {
+    "name": "Complete job",
+    "status": "completed",
+    "conclusion": "success",
+    "number": 15,
+    "started_at": "2026-12-11T01:10:52Z",
+    "completed_at": "2026-12-11T01:10:52Z"
+   }
+  ],
+  "check_run_url": "https://api.github.com/repos/thekevinbot/shard-lab/check-runs/149653979819",
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "runner_id": 1000013156,
+  "runner_name": "GitHub Actions 1000013156",
+  "runner_group_id": 0,
+  "runner_group_name": "GitHub Actions"
+ }
+]
